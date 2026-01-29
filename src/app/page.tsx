@@ -1,14 +1,14 @@
 import { PlusMenu } from "@/components/PlusMenu";
 import { CityLineSketch } from "@/components/CityLineSketch";
 import { HeroTypewriter } from "@/components/HeroTypewriter";
+import { LogoMark } from "@/components/LogoMark";
 
 export default function Home() {
   return (
     <main className="home">
       <header className="homeHeader">
         <div className="homeHeader__brand" aria-label="Noetic Group">
-          <span className="homeHeader__wordmark">Noetic</span>
-          <span className="homeHeader__wordmarkMuted">Group</span>
+          <LogoMark />
         </div>
         <PlusMenu />
       </header>
@@ -18,7 +18,7 @@ export default function Home() {
           <CityLineSketch />
         </div>
         <HeroTypewriter
-          title="NOETIC"
+          title="noetic"
           subtitle="global infrastructure. permanent by design."
         />
       </section>
